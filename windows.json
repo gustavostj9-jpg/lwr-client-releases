@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.6.14",
-    "min_version":  "0.6.5",
-    "notes":  "Logo novo na tela inicial e botão de sair corrigido",
-    "updated":  "2026-11-18T22:11:06+01:00",
+    "version":  "0.7.0",
+    "min_version":  "0.7.0",
+    "notes":  "Cliente novo do PC: visual corrigido, cursor do jogo, aviso amarelo de ataque, arma na tela inicial. Recomeço do zero (wipe).",
+    "updated":  "2026-12-06T23:25:07+01:00",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.11/LostWorldLauncher-1.4.0.exe",
@@ -13,24 +13,24 @@
     "files":  [
                   {
                       "path":  "LostWorldReborn.exe",
-                      "size":  200704,
-                      "sha256":  "14f526cff723128486933eb7457249cff2a9c9d9bb2f05f3981df6c48a45dc29",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.11/14f526cff723128486933eb7457249cff2a9c9d9bb2f05f3981df6c48a45dc29.gz",
-                      "download_size":  157127
+                      "size":  650752,
+                      "sha256":  "8ff00f988882dc7aa1624b5e31a8d9dfe8fb804e591e239697fdf084e3ba7870",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/8ff00f988882dc7aa1624b5e31a8d9dfe8fb804e591e239697fdf084e3ba7870.gz",
+                      "download_size":  107316
                   },
                   {
                       "path":  "UnityPlayer.dll",
-                      "size":  22358984,
-                      "sha256":  "0fc4db52bc71e2fcbf0fa2206aa95a5e9d95407e14935a4474f4de58e85c0eb4",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/0fc4db52bc71e2fcbf0fa2206aa95a5e9d95407e14935a4474f4de58e85c0eb4.gz",
-                      "download_size":  10018509
+                      "size":  22362568,
+                      "sha256":  "8c1bbb00b5c4cf69335beebb2d955d91eae41df1fb7a3b97d2b063a57be021ec",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/8c1bbb00b5c4cf69335beebb2d955d91eae41df1fb7a3b97d2b063a57be021ec.gz",
+                      "download_size":  10020700
                   },
                   {
                       "path":  "LostWorldReborn_Data/app.info",
-                      "size":  31,
-                      "sha256":  "6ca5a3c572762ee2ade8601002a2d305956327f28eda07127032041c3ce63f99",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/6ca5a3c572762ee2ade8601002a2d305956327f28eda07127032041c3ce63f99.bin",
-                      "download_size":  31
+                      "size":  35,
+                      "sha256":  "0c76f8f3c31fe73286e89ccbf2b281126769de8b1b1f95001de61ff5696b5a79",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/0c76f8f3c31fe73286e89ccbf2b281126769de8b1b1f95001de61ff5696b5a79.bin",
+                      "download_size":  35
                   },
                   {
                       "path":  "LostWorldReborn_Data/boot.config",
@@ -41,170 +41,142 @@
                   },
                   {
                       "path":  "LostWorldReborn_Data/globalgamemanagers",
-                      "size":  2414872,
-                      "sha256":  "13409216b5ca529aa603b6435133e793d9d5fdcc628dd89d0773f8a48f069eb4",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/13409216b5ca529aa603b6435133e793d9d5fdcc628dd89d0773f8a48f069eb4.gz",
-                      "download_size":  610300
+                      "size":  2724824,
+                      "sha256":  "8b0f0f016de8c4cf1d850a43b9b6d99363d7053b13bf4ad262612961e1333dbd",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/8b0f0f016de8c4cf1d850a43b9b6d99363d7053b13bf4ad262612961e1333dbd.gz",
+                      "download_size":  643289
                   },
                   {
                       "path":  "LostWorldReborn_Data/globalgamemanagers.assets",
-                      "size":  735244,
-                      "sha256":  "bf5621fa11c9ca8188dab1f201eb63ee35d221116a704a3de3448aff4fee080a",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/bf5621fa11c9ca8188dab1f201eb63ee35d221116a704a3de3448aff4fee080a.gz",
-                      "download_size":  153453
+                      "size":  9343616,
+                      "sha256":  "02c91bed90630e72cd2c7c5b5f8556a1543f1896ab9ab86ac3b56e541d966f9f",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/02c91bed90630e72cd2c7c5b5f8556a1543f1896ab9ab86ac3b56e541d966f9f.gz",
+                      "download_size":  1834615
                   },
                   {
                       "path":  "LostWorldReborn_Data/globalgamemanagers.assets.resS",
-                      "size":  4320000,
-                      "sha256":  "7d0bcb3a4dc207c5afc8372badb289032e54dd52e966e14aeccc5de404f7a539",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/7d0bcb3a4dc207c5afc8372badb289032e54dd52e966e14aeccc5de404f7a539.gz",
-                      "download_size":  16188
+                      "size":  24579620,
+                      "sha256":  "8ebdbd1b34cbcf3d9631c25eb7f6872a90575451e9cf44883ed237a6beb2dbb0",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/8ebdbd1b34cbcf3d9631c25eb7f6872a90575451e9cf44883ed237a6beb2dbb0.gz",
+                      "download_size":  6414379
                   },
                   {
                       "path":  "LostWorldReborn_Data/level0",
-                      "size":  5272,
-                      "sha256":  "e0286fb0f0b73ef0de640823b5994eb7e2cc3549a34d8f079dafee418b76687c",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/e0286fb0f0b73ef0de640823b5994eb7e2cc3549a34d8f079dafee418b76687c.gz",
-                      "download_size":  887
-                  },
-                  {
-                      "path":  "LostWorldReborn_Data/level0.resS",
-                      "size":  131232,
-                      "sha256":  "e29dc8d86d5efb5a19fc719e25c27941e9640f4ba68147791a203039bc1c47fc",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/e29dc8d86d5efb5a19fc719e25c27941e9640f4ba68147791a203039bc1c47fc.gz",
-                      "download_size":  70589
+                      "size":  6488,
+                      "sha256":  "372e64775f60868b540d479d4bee76baf5ab3b38527788ceedda959860cdf020",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/372e64775f60868b540d479d4bee76baf5ab3b38527788ceedda959860cdf020.gz",
+                      "download_size":  1678
                   },
                   {
                       "path":  "LostWorldReborn_Data/level1",
-                      "size":  6504,
-                      "sha256":  "e422014da280c0a624dd0f465b6af24139816782a2577aa799a8b5f91e2833dd",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/e422014da280c0a624dd0f465b6af24139816782a2577aa799a8b5f91e2833dd.gz",
-                      "download_size":  1691
+                      "size":  2360608,
+                      "sha256":  "73c6fea89e11fc87149f6bb5a8c93b0c838840cc85093f70089bf6d99f867c0a",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/73c6fea89e11fc87149f6bb5a8c93b0c838840cc85093f70089bf6d99f867c0a.gz",
+                      "download_size":  326872
                   },
                   {
                       "path":  "LostWorldReborn_Data/level2",
-                      "size":  92432,
-                      "sha256":  "dbc48b0469763391bd8feaaa04c8b7c93ffd6e881467cd73f81b0e664bd9f40c",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/dbc48b0469763391bd8feaaa04c8b7c93ffd6e881467cd73f81b0e664bd9f40c.gz",
-                      "download_size":  16708
+                      "size":  92416,
+                      "sha256":  "a3aac1c3d1a424506d6388d694af4ed487de948f6c64025da426dc4fd07d8424",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/a3aac1c3d1a424506d6388d694af4ed487de948f6c64025da426dc4fd07d8424.gz",
+                      "download_size":  16720
                   },
                   {
-                      "path":  "LostWorldReborn_Data/level3",
-                      "size":  2360656,
-                      "sha256":  "4fb18e2d2dc40d754aaa541eaa3d4dda717cd6e48ae73a4416f245e67c343896",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/4fb18e2d2dc40d754aaa541eaa3d4dda717cd6e48ae73a4416f245e67c343896.gz",
-                      "download_size":  326883
+                      "path":  "LostWorldReborn_Data/LostWorld.CombatHud.cfg",
+                      "size":  238,
+                      "sha256":  "adfe77ed6dc8d15824a46b850a342e50230492433120ef693c5afefe2171e8e5",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/adfe77ed6dc8d15824a46b850a342e50230492433120ef693c5afefe2171e8e5.gz",
+                      "download_size":  205
                   },
                   {
                       "path":  "LostWorldReborn_Data/resources.assets",
-                      "size":  83159696,
-                      "sha256":  "af56a9f491e8b72a89e1142e70740af0e45521aef670b11e25c678c8ed1c639f",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.7/af56a9f491e8b72a89e1142e70740af0e45521aef670b11e25c678c8ed1c639f.gz",
-                      "download_size":  23299483
+                      "size":  65637040,
+                      "sha256":  "04b15e610979f65a800684906c321856d09e4fd2f39fb481f08e829623cf767a",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/04b15e610979f65a800684906c321856d09e4fd2f39fb481f08e829623cf767a.gz",
+                      "download_size":  19596656
                   },
                   {
                       "path":  "LostWorldReborn_Data/resources.assets.resS",
-                      "size":  23413944,
-                      "sha256":  "e45d1491210d149bd6b3b0cef44b9cc70d64219e575931702936f2a3fca1781c",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/e45d1491210d149bd6b3b0cef44b9cc70d64219e575931702936f2a3fca1781c.gz",
-                      "download_size":  6210073
+                      "size":  26393576,
+                      "sha256":  "37499736e8fda3ceb5ff6a7012c8fa9cbd12292145a6dcc7a054d4eaaaa9d03e",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/37499736e8fda3ceb5ff6a7012c8fa9cbd12292145a6dcc7a054d4eaaaa9d03e.gz",
+                      "download_size":  11427693
                   },
                   {
                       "path":  "LostWorldReborn_Data/sharedassets0.assets",
-                      "size":  61656,
-                      "sha256":  "b3bf87e4eb735b1c7daeffc122945395ffee1941fe27c8f84a2a0fc5ea0c104e",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/b3bf87e4eb735b1c7daeffc122945395ffee1941fe27c8f84a2a0fc5ea0c104e.gz",
-                      "download_size":  10857
+                      "size":  11476,
+                      "sha256":  "331298c5fcaf2756605a56c678969532a40ddffa4fefa3e61e8810367c3535c9",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/331298c5fcaf2756605a56c678969532a40ddffa4fefa3e61e8810367c3535c9.gz",
+                      "download_size":  1556
                   },
                   {
                       "path":  "LostWorldReborn_Data/sharedassets1.assets",
-                      "size":  4608,
-                      "sha256":  "7c8aec758daa4c23fdf4ecb9a9e2ea154293aea9e98c4171b50c1954e72cda78",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/7c8aec758daa4c23fdf4ecb9a9e2ea154293aea9e98c4171b50c1954e72cda78.gz",
-                      "download_size":  432
+                      "size":  29883608,
+                      "sha256":  "583377fdcb8b32cb1371c16bcbbe61c59b7b6abf7b9d8ddc46af9c645f56412f",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/583377fdcb8b32cb1371c16bcbbe61c59b7b6abf7b9d8ddc46af9c645f56412f.gz",
+                      "download_size":  15126034
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/sharedassets1.assets.resS",
+                      "size":  21515760,
+                      "sha256":  "c6c3db3756e2c3f334798c2bf39e376eb158da6f7d42f51fecfbf4d7375d816a",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/c6c3db3756e2c3f334798c2bf39e376eb158da6f7d42f51fecfbf4d7375d816a.gz",
+                      "download_size":  11377273
                   },
                   {
                       "path":  "LostWorldReborn_Data/sharedassets2.assets",
-                      "size":  1070580,
-                      "sha256":  "dd9fa75742bed76c26651901ac27c924f3a6bb0b0f7aebd889e7d207310857da",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/dd9fa75742bed76c26651901ac27c924f3a6bb0b0f7aebd889e7d207310857da.gz",
-                      "download_size":  233892
+                      "size":  48572,
+                      "sha256":  "72c99a1675c464ef4d20091a751678054f608352c1de080924693655015cc67f",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/72c99a1675c464ef4d20091a751678054f608352c1de080924693655015cc67f.gz",
+                      "download_size":  9871
                   },
                   {
                       "path":  "LostWorldReborn_Data/sharedassets2.assets.resS",
-                      "size":  5671044,
-                      "sha256":  "57868e559da378e241f1a688a27643ace7551d8c3bdcce73039abbe50324238a",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/57868e559da378e241f1a688a27643ace7551d8c3bdcce73039abbe50324238a.gz",
-                      "download_size":  4027866
-                  },
-                  {
-                      "path":  "LostWorldReborn_Data/sharedassets3.assets",
-                      "size":  31172768,
-                      "sha256":  "68f6737e1e35690a7c55da19d45827d6dd080cad73d422c539f7fa8050ba3fae",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/68f6737e1e35690a7c55da19d45827d6dd080cad73d422c539f7fa8050ba3fae.gz",
-                      "download_size":  15380633
-                  },
-                  {
-                      "path":  "LostWorldReborn_Data/sharedassets3.assets.resS",
-                      "size":  12392352,
-                      "sha256":  "8c739ec5a43506845e4c88ed37d7fc2b8603ecae07c98438120fc1699be839be",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/8c739ec5a43506845e4c88ed37d7fc2b8603ecae07c98438120fc1699be839be.gz",
-                      "download_size":  6343674
-                  },
-                  {
-                      "path":  "LostWorldReborn_Data/version.txt",
-                      "size":  3,
-                      "sha256":  "0faf54c7569cac28ec5462f872384f7c0de0d9d7c6290d53579c916e32f8e3d1",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/0faf54c7569cac28ec5462f872384f7c0de0d9d7c6290d53579c916e32f8e3d1.bin",
-                      "download_size":  3
+                      "size":  9354544,
+                      "sha256":  "201ae8663dfd1d5d8e2a97bf52d45142c0bef8455609634902125e779a24ecc8",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/201ae8663dfd1d5d8e2a97bf52d45142c0bef8455609634902125e779a24ecc8.gz",
+                      "download_size":  6993311
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/Assembly-CSharp-firstpass.dll",
-                      "size":  5120,
-                      "sha256":  "5e81a36477d33de79283c19a644e9b2563c6bf513dae84514009401c3659e877",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/5e81a36477d33de79283c19a644e9b2563c6bf513dae84514009401c3659e877.gz",
-                      "download_size":  2151
+                      "size":  7680,
+                      "sha256":  "a32a5417f1001729475818f775119c6ecfed93030f6097446930ac5e653cf22a",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/a32a5417f1001729475818f775119c6ecfed93030f6097446930ac5e653cf22a.gz",
+                      "download_size":  3225
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/Assembly-CSharp.dll",
-                      "size":  6067712,
-                      "sha256":  "9a5c7e6255a8f5ed577c8a0717de134c26c9b7fc54224a03be13bf1f5896222b",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.13/9a5c7e6255a8f5ed577c8a0717de134c26c9b7fc54224a03be13bf1f5896222b.gz",
-                      "download_size":  2323451
+                      "size":  6505472,
+                      "sha256":  "ac99d7e4c1c6089e1d9f209b4b9a1625bce5c3cc8e7be6cba3c94073d252068e",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/ac99d7e4c1c6089e1d9f209b4b9a1625bce5c3cc8e7be6cba3c94073d252068e.gz",
+                      "download_size":  2419921
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/Debug.dll",
                       "size":  5632,
-                      "sha256":  "549d70165769ca0dbc2df491da7276ee6379946cf8b4087ba7081e9758347d8e",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/549d70165769ca0dbc2df491da7276ee6379946cf8b4087ba7081e9758347d8e.gz",
-                      "download_size":  2179
-                  },
-                  {
-                      "path":  "LostWorldReborn_Data/Managed/Durango.Localization.Overrides.dll",
-                      "size":  8192,
-                      "sha256":  "7d83c7876898bff1ef6f4700dc8ca4abd5d7bf157b76faed52c7eac24302c4a1",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/7d83c7876898bff1ef6f4700dc8ca4abd5d7bf157b76faed52c7eac24302c4a1.gz",
-                      "download_size":  3967
+                      "sha256":  "a95d5ada442f5f1b973b46d476a6d7cf069f7061237cbac78ed50f1d3dcd8030",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/a95d5ada442f5f1b973b46d476a6d7cf069f7061237cbac78ed50f1d3dcd8030.gz",
+                      "download_size":  2276
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/ExternalLibrary.dll",
-                      "size":  1682432,
-                      "sha256":  "891937fb48ae90122e2cfa8d3f85eb33e957051684e83fced90f1367ebe0c847",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/891937fb48ae90122e2cfa8d3f85eb33e957051684e83fced90f1367ebe0c847.gz",
-                      "download_size":  603261
+                      "size":  1689600,
+                      "sha256":  "1a454f501be73b59dac1a63cc163c5440c07a967f4e8ea2ec9fdd656951192d6",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/1a454f501be73b59dac1a63cc163c5440c07a967f4e8ea2ec9fdd656951192d6.gz",
+                      "download_size":  608063
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/ICSharpCode.SharpZipLib.dll",
-                      "size":  200704,
-                      "sha256":  "40b3d590f95191f3e33e5d00e534fa40f823d9b1bb2a9afe05f139c4e0a3af8d",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/40b3d590f95191f3e33e5d00e534fa40f823d9b1bb2a9afe05f139c4e0a3af8d.gz",
-                      "download_size":  81775
+                      "size":  200192,
+                      "sha256":  "7a16912a1a544ebced9b96dd46f6303d387862465646a30e55e9546b84988209",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/7a16912a1a544ebced9b96dd46f6303d387862465646a30e55e9546b84988209.gz",
+                      "download_size":  83925
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/LostWorld.Client.dll",
                       "size":  942592,
-                      "sha256":  "b9e4ed3d0d8f57b56c15c6a504c1c9fc97dcecb204feee3a409fcbbd10417e2a",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.14/b9e4ed3d0d8f57b56c15c6a504c1c9fc97dcecb204feee3a409fcbbd10417e2a.bin",
+                      "sha256":  "b96f0114bb2ea2902c139e09574b67f2ef2890393933300ae15e6d53a8b11e8b",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/b96f0114bb2ea2902c139e09574b67f2ef2890393933300ae15e6d53a8b11e8b.bin",
                       "download_size":  942592
                   },
                   {
@@ -222,88 +194,60 @@
                       "download_size":  4648
                   },
                   {
-                      "path":  "LostWorldReborn_Data/Managed/Mono.Posix.dll",
-                      "size":  184320,
-                      "sha256":  "b1231f3796c2843ffbe045bbb59eca92b1f36a03cb39558ac2aed02123262d03",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/b1231f3796c2843ffbe045bbb59eca92b1f36a03cb39558ac2aed02123262d03.gz",
-                      "download_size":  73850
-                  },
-                  {
                       "path":  "LostWorldReborn_Data/Managed/Mono.Security.dll",
-                      "size":  294912,
-                      "sha256":  "ea28bf59e542587e3b678e064a95f448eb0d8e2bd02e869290158ddba39e285b",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/ea28bf59e542587e3b678e064a95f448eb0d8e2bd02e869290158ddba39e285b.gz",
-                      "download_size":  117786
+                      "size":  293376,
+                      "sha256":  "b941bdbdf9f8eb5600ca9a86febba43ff57e2706a9739f161640e5ba8707febb",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/b941bdbdf9f8eb5600ca9a86febba43ff57e2706a9739f161640e5ba8707febb.gz",
+                      "download_size":  117473
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/mscorlib.dll",
-                      "size":  2590208,
-                      "sha256":  "b6f343a7f0561689383bbf104ca7185489af72c7e3bf55edb03463d94cde3a07",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/b6f343a7f0561689383bbf104ca7185489af72c7e3bf55edb03463d94cde3a07.gz",
-                      "download_size":  897384
+                      "size":  2497024,
+                      "sha256":  "b257f70be9198e192faa80793709dee2c76e2a438c63b4caa262e2640aad7cea",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/b257f70be9198e192faa80793709dee2c76e2a438c63b4caa262e2640aad7cea.gz",
+                      "download_size":  868295
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/MsgPack.dll",
-                      "size":  416256,
-                      "sha256":  "c180e2bb273a7c4f21f80aeb359f12a9d52adc5ed28848fdf580499673071bf2",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/c180e2bb273a7c4f21f80aeb359f12a9d52adc5ed28848fdf580499673071bf2.gz",
-                      "download_size":  142724
+                      "size":  472576,
+                      "sha256":  "1883182d6632266c4fd9e470e6ed16d73c43b86a038dbffa86df06078617911d",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/1883182d6632266c4fd9e470e6ed16d73c43b86a038dbffa86df06078617911d.gz",
+                      "download_size":  150382
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/NCalc.dll",
-                      "size":  194560,
-                      "sha256":  "49c354d23416a658b329e3f8668de34c029a7ff8c24f05fac498a572ca215d25",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/49c354d23416a658b329e3f8668de34c029a7ff8c24f05fac498a572ca215d25.gz",
-                      "download_size":  63406
+                      "size":  180224,
+                      "sha256":  "2a78b9a3ade0431dbc0092f36f5c05bd24cd9485dee4baa245852e8c9db65956",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/2a78b9a3ade0431dbc0092f36f5c05bd24cd9485dee4baa245852e8c9db65956.gz",
+                      "download_size":  59935
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/snappy.net.dll",
                       "size":  15872,
-                      "sha256":  "cc813747e33c05b6d0a005387baceb9670831b772766f606f61b0a7d94752c86",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/cc813747e33c05b6d0a005387baceb9670831b772766f606f61b0a7d94752c86.gz",
-                      "download_size":  6764
-                  },
-                  {
-                      "path":  "LostWorldReborn_Data/Managed/System.Configuration.dll",
-                      "size":  124928,
-                      "sha256":  "35881f60c068635a8de7f4edf3664477ddfa8f7238267696fa0fb628cd48d898",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/35881f60c068635a8de7f4edf3664477ddfa8f7238267696fa0fb628cd48d898.gz",
-                      "download_size":  49748
+                      "sha256":  "64110a251c0f44f7cff88b06690d2718af56e45827d1024f279df7892e56656d",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/64110a251c0f44f7cff88b06690d2718af56e45827d1024f279df7892e56656d.gz",
+                      "download_size":  6707
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/System.Core.dll",
-                      "size":  297984,
-                      "sha256":  "e6312c20780863e5a6998b24ae09befb6a48c0ece0f5d0815b9c84a3522f2773",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/e6312c20780863e5a6998b24ae09befb6a48c0ece0f5d0815b9c84a3522f2773.gz",
-                      "download_size":  112707
+                      "size":  265728,
+                      "sha256":  "85dde564a3a56a63fa05a976a216998af7824c7596e428842b61f9b4e9bd9b33",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/85dde564a3a56a63fa05a976a216998af7824c7596e428842b61f9b4e9bd9b33.gz",
+                      "download_size":  101437
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/System.dll",
-                      "size":  1679360,
-                      "sha256":  "2cff3d3d7382a19fbb4eb01773c0ce750edd9c3d8bf655bd652a2d50cb093a35",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/2cff3d3d7382a19fbb4eb01773c0ce750edd9c3d8bf655bd652a2d50cb093a35.gz",
-                      "download_size":  621681
-                  },
-                  {
-                      "path":  "LostWorldReborn_Data/Managed/System.Drawing.dll",
-                      "size":  448512,
-                      "sha256":  "98b3bdd440a6577ba28872bc0203fa64f6225d2766527b4b54f52af4484d9c3d",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/98b3bdd440a6577ba28872bc0203fa64f6225d2766527b4b54f52af4484d9c3d.gz",
-                      "download_size":  157436
-                  },
-                  {
-                      "path":  "LostWorldReborn_Data/Managed/System.Security.dll",
-                      "size":  135168,
-                      "sha256":  "31bf9a676893339481c49128b9bd59c41a7a88b54dad50e56ff40468a1315b73",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/31bf9a676893339481c49128b9bd59c41a7a88b54dad50e56ff40468a1315b73.gz",
-                      "download_size":  52757
+                      "size":  1069568,
+                      "sha256":  "21ff42cc9e941f33fb6c8c84fe29f5f66fd059c63968b2f223616ca49be860e7",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/21ff42cc9e941f33fb6c8c84fe29f5f66fd059c63968b2f223616ca49be860e7.gz",
+                      "download_size":  396959
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/System.Xml.dll",
-                      "size":  1270272,
-                      "sha256":  "1dfa3dbc35b9a5b26909eabbcf304064df659ff698539535206a005553150aed",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/1dfa3dbc35b9a5b26909eabbcf304064df659ff698539535206a005553150aed.gz",
-                      "download_size":  431797
+                      "size":  1232384,
+                      "sha256":  "8f62910eece8349f897126aaf2247fd1b160a8797e4bfccd55766a091f979167",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/8f62910eece8349f897126aaf2247fd1b160a8797e4bfccd55766a091f979167.gz",
+                      "download_size":  419201
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.AccessibilityModule.dll",
@@ -313,6 +257,13 @@
                       "download_size":  2747
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.AccessibilityModule.xml",
+                      "size":  1231,
+                      "sha256":  "513410936cda036e9e9d79fb1b06ffaac2c426f36df33a993cd490e4c704260a",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/513410936cda036e9e9d79fb1b06ffaac2c426f36df33a993cd490e4c704260a.gz",
+                      "download_size":  539
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.AIModule.dll",
                       "size":  30720,
                       "sha256":  "3ff748e9f6d9e39ed82d0ab5811f65b3029b42577101d9cbbcc66c53b8d913c3",
@@ -320,11 +271,11 @@
                       "download_size":  12028
                   },
                   {
-                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.Analytics.dll",
-                      "size":  20480,
-                      "sha256":  "3b6e2fe6290623b565307fd0f3615bb4bad22afb7a57ffa7728b35fc091eebab",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/3b6e2fe6290623b565307fd0f3615bb4bad22afb7a57ffa7728b35fc091eebab.gz",
-                      "download_size":  8730
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.AIModule.xml",
+                      "size":  59638,
+                      "sha256":  "b2265434f598342d9e5883ecc65f38353a7662e0c32ba46c5f9a91cc7f94b759",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/b2265434f598342d9e5883ecc65f38353a7662e0c32ba46c5f9a91cc7f94b759.gz",
+                      "download_size":  8489
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.AnimationModule.dll",
@@ -334,11 +285,25 @@
                       "download_size":  27199
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.AnimationModule.xml",
+                      "size":  122285,
+                      "sha256":  "9755cdf78253766593cc37be230cf83339ee6181ab2fc671d4637d383c42df31",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/9755cdf78253766593cc37be230cf83339ee6181ab2fc671d4637d383c42df31.gz",
+                      "download_size":  13905
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.ARModule.dll",
                       "size":  20992,
                       "sha256":  "67d660dd74f837fd1455326564c977b0038fdeca690d3acacd2641cb7179d1b1",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/67d660dd74f837fd1455326564c977b0038fdeca690d3acacd2641cb7179d1b1.gz",
                       "download_size":  9083
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.ARModule.xml",
+                      "size":  3009,
+                      "sha256":  "87154021308c172fab924032bde59964abd961bea2f2d2146ba52adc1b31b4bf",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/87154021308c172fab924032bde59964abd961bea2f2d2146ba52adc1b31b4bf.gz",
+                      "download_size":  843
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.AssetBundleModule.dll",
@@ -348,11 +313,25 @@
                       "download_size":  1697
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.AssetBundleModule.xml",
+                      "size":  174,
+                      "sha256":  "fd5ad4a4c49af8b9267d27b96cc91a74e32f8c20c96566f59373a2e44a6ca484",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/fd5ad4a4c49af8b9267d27b96cc91a74e32f8c20c96566f59373a2e44a6ca484.gz",
+                      "download_size":  148
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.AudioModule.dll",
                       "size":  46592,
                       "sha256":  "13e39acf9517b3f08950db54d75ba1bc30a6ea7002b1fb4ab75a6b17e6cbddd8",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/13e39acf9517b3f08950db54d75ba1bc30a6ea7002b1fb4ab75a6b17e6cbddd8.gz",
                       "download_size":  18167
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.AudioModule.xml",
+                      "size":  78809,
+                      "sha256":  "def48d3cfe6a0f7f02ef1936eb13852ee132643c3411558943b1c486a47117eb",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/def48d3cfe6a0f7f02ef1936eb13852ee132643c3411558943b1c486a47117eb.gz",
+                      "download_size":  11026
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.ClothModule.dll",
@@ -362,11 +341,25 @@
                       "download_size":  3875
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.ClothModule.xml",
+                      "size":  9935,
+                      "sha256":  "0c6977bf8530f79b2f744517b3217e93ce7f3df27455dd27773566cab344875b",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/0c6977bf8530f79b2f744517b3217e93ce7f3df27455dd27773566cab344875b.gz",
+                      "download_size":  1730
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.ClusterInputModule.dll",
                       "size":  5632,
                       "sha256":  "911839f0fbd98e629467e974317a8bfec5e1930cd7588c6f9e81a887c7a5a010",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/911839f0fbd98e629467e974317a8bfec5e1930cd7588c6f9e81a887c7a5a010.gz",
                       "download_size":  2112
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.ClusterInputModule.xml",
+                      "size":  5274,
+                      "sha256":  "e88df2513a0cb45f461179f4b63b63376f09ea44a69d8aadee840ed4d61ff64d",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/e88df2513a0cb45f461179f4b63b63376f09ea44a69d8aadee840ed4d61ff64d.gz",
+                      "download_size":  975
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.ClusterRendererModule.dll",
@@ -376,11 +369,25 @@
                       "download_size":  1710
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.ClusterRendererModule.xml",
+                      "size":  1003,
+                      "sha256":  "afc41df728b843af12c3701f891480bad9ab080afbda50cd5cf04ed27e11f3a1",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/afc41df728b843af12c3701f891480bad9ab080afbda50cd5cf04ed27e11f3a1.gz",
+                      "download_size":  358
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.CoreModule.dll",
                       "size":  680960,
                       "sha256":  "49c2eb2295d731773a5549fc2325c9633e908ded86f31a2e80dfb5df79150887",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/49c2eb2295d731773a5549fc2325c9633e908ded86f31a2e80dfb5df79150887.gz",
                       "download_size":  237636
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.CoreModule.xml",
+                      "size":  1458061,
+                      "sha256":  "fe8432c9a2162272514446e1f011ae3301544ce43928bf74705fbdd2933a6e21",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/fe8432c9a2162272514446e1f011ae3301544ce43928bf74705fbdd2933a6e21.gz",
+                      "download_size":  157523
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.CrashReportingModule.dll",
@@ -390,6 +397,13 @@
                       "download_size":  1669
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.CrashReportingModule.xml",
+                      "size":  655,
+                      "sha256":  "97ee8b770cf4f135a2b256855b382e833c02537af331213ad36fc0ab526b33bb",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/97ee8b770cf4f135a2b256855b382e833c02537af331213ad36fc0ab526b33bb.gz",
+                      "download_size":  303
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.DirectorModule.dll",
                       "size":  7168,
                       "sha256":  "2618cda49fd6a769158b56270c61800308c0c5107b60eacb03ec33c3ad951220",
@@ -397,11 +411,18 @@
                       "download_size":  2926
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.DirectorModule.xml",
+                      "size":  7165,
+                      "sha256":  "e41ed3770a461eccecc7b49179563059b55146779e78ddcf1aa876c22f12cbf4",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/e41ed3770a461eccecc7b49179563059b55146779e78ddcf1aa876c22f12cbf4.gz",
+                      "download_size":  1248
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.dll",
                       "size":  53248,
-                      "sha256":  "7bd482e8494aaba675ade29527fa38a2d115d80286dea74d43c1f3faf7f81622",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/7bd482e8494aaba675ade29527fa38a2d115d80286dea74d43c1f3faf7f81622.gz",
-                      "download_size":  17851
+                      "sha256":  "08e74e3af524a262369a1e3b46ec4de5ab68b584263a41b5fb92d10b75b91088",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/08e74e3af524a262369a1e3b46ec4de5ab68b584263a41b5fb92d10b75b91088.gz",
+                      "download_size":  17886
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.GameCenterModule.dll",
@@ -411,11 +432,25 @@
                       "download_size":  9293
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.GameCenterModule.xml",
+                      "size":  19303,
+                      "sha256":  "80f38007463c9a34d725c29424334a725b9f6a7d141d6c24fdd20aa2369b0a2d",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/80f38007463c9a34d725c29424334a725b9f6a7d141d6c24fdd20aa2369b0a2d.gz",
+                      "download_size":  2582
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.GridModule.dll",
                       "size":  8704,
                       "sha256":  "e9b1cf564ccdcbec9d055fae62ac416728fb6bb30a18f2ae29992b2c40f71ddd",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/e9b1cf564ccdcbec9d055fae62ac416728fb6bb30a18f2ae29992b2c40f71ddd.gz",
                       "download_size":  3077
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.GridModule.xml",
+                      "size":  8627,
+                      "sha256":  "7ec9aa389e612902a314fb9e11470182f716fa3d515081d239e0580aaad93d56",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/7ec9aa389e612902a314fb9e11470182f716fa3d515081d239e0580aaad93d56.gz",
+                      "download_size":  1091
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.ImageConversionModule.dll",
@@ -425,11 +460,25 @@
                       "download_size":  1965
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.ImageConversionModule.xml",
+                      "size":  2328,
+                      "sha256":  "933698077a3ddce310b49be5c0389e9e32014261ac61ae39dfc65cc86e406c99",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/933698077a3ddce310b49be5c0389e9e32014261ac61ae39dfc65cc86e406c99.gz",
+                      "download_size":  636
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.IMGUIModule.dll",
                       "size":  137216,
                       "sha256":  "ada4d147928e0ec37913d1d54129881c6c87bfbfb9479d8af251424ba05a7f38",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/ada4d147928e0ec37913d1d54129881c6c87bfbfb9479d8af251424ba05a7f38.gz",
                       "download_size":  51868
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.IMGUIModule.xml",
+                      "size":  288176,
+                      "sha256":  "86d2433bcff7fb63c0d178dbebdc18e82aa841237fe325782801462b77b4b5bf",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/86d2433bcff7fb63c0d178dbebdc18e82aa841237fe325782801462b77b4b5bf.gz",
+                      "download_size":  16066
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.InputModule.dll",
@@ -439,6 +488,13 @@
                       "download_size":  4585
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.InputModule.xml",
+                      "size":  168,
+                      "sha256":  "0fa7453f46fe0847961c7bc82f9fb54819061f6f44e0806e04c01412fc54eda6",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/0fa7453f46fe0847961c7bc82f9fb54819061f6f44e0806e04c01412fc54eda6.gz",
+                      "download_size":  145
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.JSONSerializeModule.dll",
                       "size":  4608,
                       "sha256":  "b286cd652cb6ccb7d2514790ead91ccb5520bb0be185d63963f8eb79ab77efbe",
@@ -446,11 +502,18 @@
                       "download_size":  1853
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.JSONSerializeModule.xml",
+                      "size":  2515,
+                      "sha256":  "8521c07f0137dd7f41445ae73eba7894d49218e174bef702288732d6dfa0f7c3",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/8521c07f0137dd7f41445ae73eba7894d49218e174bef702288732d6dfa0f7c3.gz",
+                      "download_size":  564
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.Networking.dll",
                       "size":  255488,
-                      "sha256":  "eb0254ac6a0eea4cf21a5502d78810f214a57ce75dd63bd24ce99102f3d33dbb",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/eb0254ac6a0eea4cf21a5502d78810f214a57ce75dd63bd24ce99102f3d33dbb.gz",
-                      "download_size":  91169
+                      "sha256":  "9e97f49fae568a4fd4f148c831946f83602abf6be6646c3a799870c855b2531b",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/9e97f49fae568a4fd4f148c831946f83602abf6be6646c3a799870c855b2531b.gz",
+                      "download_size":  91223
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.ParticlesLegacyModule.dll",
@@ -460,11 +523,25 @@
                       "download_size":  4764
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.ParticlesLegacyModule.xml",
+                      "size":  12318,
+                      "sha256":  "cafef3e8c22bf3ee73b7294c91a6b57c2163e1804821e2983dc4371ba260debd",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/cafef3e8c22bf3ee73b7294c91a6b57c2163e1804821e2983dc4371ba260debd.gz",
+                      "download_size":  1899
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.ParticleSystemModule.dll",
                       "size":  103936,
                       "sha256":  "8fbeea84a47439599036d660bc058c9e0569d6679a6fcf336ce71d0a7375ac9f",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/8fbeea84a47439599036d660bc058c9e0569d6679a6fcf336ce71d0a7375ac9f.gz",
                       "download_size":  33733
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.ParticleSystemModule.xml",
+                      "size":  164237,
+                      "sha256":  "1af5803cb348f68d845a15c55bad3eed49fcd1d0ef3848131296d858d0605eec",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/1af5803cb348f68d845a15c55bad3eed49fcd1d0ef3848131296d858d0605eec.gz",
+                      "download_size":  17955
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
@@ -474,11 +551,25 @@
                       "download_size":  1678
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.PerformanceReportingModule.xml",
+                      "size":  592,
+                      "sha256":  "3913b89913cfea0aab074664ce2070e646dbac9c0a15c2b39a9ff746412de379",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/3913b89913cfea0aab074664ce2070e646dbac9c0a15c2b39a9ff746412de379.gz",
+                      "download_size":  284
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.Physics2DModule.dll",
                       "size":  72192,
                       "sha256":  "96353c6a115e3c746fbc63c8338dfc14a91a5dc0d15b1f9ef578cad997e17dec",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/96353c6a115e3c746fbc63c8338dfc14a91a5dc0d15b1f9ef578cad997e17dec.gz",
                       "download_size":  24230
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.Physics2DModule.xml",
+                      "size":  150171,
+                      "sha256":  "300a865ce22847abca038fb7f4b2c181e0bdd7a67c1b7931742471b4ac2122d5",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/300a865ce22847abca038fb7f4b2c181e0bdd7a67c1b7931742471b4ac2122d5.gz",
+                      "download_size":  15197
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.PhysicsModule.dll",
@@ -488,11 +579,11 @@
                       "download_size":  21533
                   },
                   {
-                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.Purchasing.dll",
-                      "size":  29696,
-                      "sha256":  "57d1abd05bf694d22fbf2b3e4e50b97a802c0c4b5514254437980c883d70c908",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/57d1abd05bf694d22fbf2b3e4e50b97a802c0c4b5514254437980c883d70c908.gz",
-                      "download_size":  12750
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.PhysicsModule.xml",
+                      "size":  111390,
+                      "sha256":  "da856056cd6770d4095b6ac6c86b85cd79fab4c93f71e02268b8913405fecdbd",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/da856056cd6770d4095b6ac6c86b85cd79fab4c93f71e02268b8913405fecdbd.gz",
+                      "download_size":  12979
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
@@ -502,11 +593,25 @@
                       "download_size":  1716
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.ScreenCaptureModule.xml",
+                      "size":  998,
+                      "sha256":  "b9ab8db7f029d314a0c1b42cbfd17018b9598ba05e763155f7c4f34b2ad00418",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/b9ab8db7f029d314a0c1b42cbfd17018b9598ba05e763155f7c4f34b2ad00418.gz",
+                      "download_size":  379
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.SharedInternalsModule.dll",
                       "size":  15360,
                       "sha256":  "8a99777b125d6149ba0875754501c9c25e9018624c904bfc27a349c2582f4f60",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/8a99777b125d6149ba0875754501c9c25e9018624c904bfc27a349c2582f4f60.gz",
                       "download_size":  5491
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.SharedInternalsModule.xml",
+                      "size":  178,
+                      "sha256":  "7a1bf849c1719b48815de5e8d93dce163b8d3e8c3df3e059bb699a0e2766b310",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/7a1bf849c1719b48815de5e8d93dce163b8d3e8c3df3e059bb699a0e2766b310.gz",
+                      "download_size":  152
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.SpatialTracking.dll",
@@ -523,11 +628,25 @@
                       "download_size":  2068
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.SpriteMaskModule.xml",
+                      "size":  1722,
+                      "sha256":  "161c2ed9d537c2f10589b0bc75a7b41a7d15a7f1f030d16d3e8fbc5aa549e489",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/161c2ed9d537c2f10589b0bc75a7b41a7d15a7f1f030d16d3e8fbc5aa549e489.gz",
+                      "download_size":  446
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.SpriteShapeModule.dll",
                       "size":  5632,
                       "sha256":  "759878115e9713c447378e15b6f5164688977fe4193c5b43f34e12071a2ab3cf",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/759878115e9713c447378e15b6f5164688977fe4193c5b43f34e12071a2ab3cf.gz",
                       "download_size":  2172
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.SpriteShapeModule.xml",
+                      "size":  7700,
+                      "sha256":  "a0eb215de85bea828e37c3a5280b1891f75fd18bf10c308e4becd6cf518f9834",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/a0eb215de85bea828e37c3a5280b1891f75fd18bf10c308e4becd6cf518f9834.gz",
+                      "download_size":  1345
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.StandardEvents.dll",
@@ -544,11 +663,25 @@
                       "download_size":  4647
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.StyleSheetsModule.xml",
+                      "size":  174,
+                      "sha256":  "063f45e2edb99a096432fcee6ef47dd533c88eedb9aeb3bb5009b325a947afa2",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/063f45e2edb99a096432fcee6ef47dd533c88eedb9aeb3bb5009b325a947afa2.gz",
+                      "download_size":  149
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.TerrainModule.dll",
                       "size":  30208,
                       "sha256":  "48c4d735402507e83ff19b660b87d216ebda2a3d703af02a95c482d3370e342c",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/48c4d735402507e83ff19b660b87d216ebda2a3d703af02a95c482d3370e342c.gz",
                       "download_size":  11236
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.TerrainModule.xml",
+                      "size":  31208,
+                      "sha256":  "8863d2b09c3f18efc0ca6d37529c3f971f525d15581855f28de43d688a379f7f",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/8863d2b09c3f18efc0ca6d37529c3f971f525d15581855f28de43d688a379f7f.gz",
+                      "download_size":  5008
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
@@ -558,6 +691,13 @@
                       "download_size":  1673
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.TerrainPhysicsModule.xml",
+                      "size":  492,
+                      "sha256":  "8985add14e74e15e832eae2abb4526c5802ebbab6f1a5d75d88495a980a752ae",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/8985add14e74e15e832eae2abb4526c5802ebbab6f1a5d75d88495a980a752ae.gz",
+                      "download_size":  247
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.TextRenderingModule.dll",
                       "size":  22016,
                       "sha256":  "d23a0e16c9548012317e67379c2e8b283f3a2af314ff9e6a1ebbfe9a9501bf84",
@@ -565,11 +705,25 @@
                       "download_size":  9240
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.TextRenderingModule.xml",
+                      "size":  31175,
+                      "sha256":  "39777cf808301bfc376c4a86333e7de6c325265584388183c123e93c6355b2ea",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/39777cf808301bfc376c4a86333e7de6c325265584388183c123e93c6355b2ea.gz",
+                      "download_size":  4168
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.TilemapModule.dll",
                       "size":  18944,
                       "sha256":  "f50a572b751e6f5c79cc73feb6e7403a350ca69663bebdad110a05e95ccf5e6f",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/f50a572b751e6f5c79cc73feb6e7403a350ca69663bebdad110a05e95ccf5e6f.gz",
                       "download_size":  7511
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.TilemapModule.xml",
+                      "size":  39815,
+                      "sha256":  "ac7a0105c37e395fe4a90248beb3709c279734955a149f06123425f2b29e4075",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/ac7a0105c37e395fe4a90248beb3709c279734955a149f06123425f2b29e4075.gz",
+                      "download_size":  4479
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.Timeline.dll",
@@ -580,10 +734,10 @@
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.UI.dll",
-                      "size":  251392,
-                      "sha256":  "44682968d2580c487618679bfda2bed61f8274ca6d41a99f79452993f05ba694",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/44682968d2580c487618679bfda2bed61f8274ca6d41a99f79452993f05ba694.gz",
-                      "download_size":  101249
+                      "size":  252416,
+                      "sha256":  "cecfd7ac133454b61fcfd376520b89671255d4913942fd4873c78d211e3d2fa1",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/cecfd7ac133454b61fcfd376520b89671255d4913942fd4873c78d211e3d2fa1.gz",
+                      "download_size":  101735
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.UIElementsModule.dll",
@@ -593,11 +747,25 @@
                       "download_size":  76394
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.UIElementsModule.xml",
+                      "size":  129170,
+                      "sha256":  "244b7fd30b768727873ad699d3c0b282f5ee5cb9efbd6d37aaacc124994db2e7",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/244b7fd30b768727873ad699d3c0b282f5ee5cb9efbd6d37aaacc124994db2e7.gz",
+                      "download_size":  13741
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.UIModule.dll",
                       "size":  17408,
                       "sha256":  "5c5fa6a1788c1c4c7475972b0898a083d4fd2fc20df8f0f88ea91274f3554e18",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/5c5fa6a1788c1c4c7475972b0898a083d4fd2fc20df8f0f88ea91274f3554e18.gz",
                       "download_size":  7461
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.UIModule.xml",
+                      "size":  24389,
+                      "sha256":  "a604b1093e43fe6072fb772bdab681ef960f14ac99802d001af1aa58db4e38f8",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/a604b1093e43fe6072fb772bdab681ef960f14ac99802d001af1aa58db4e38f8.gz",
+                      "download_size":  3923
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.UNETModule.dll",
@@ -607,11 +775,25 @@
                       "download_size":  26306
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.UNETModule.xml",
+                      "size":  105236,
+                      "sha256":  "325598bfb2eeabc0aa105e580ba0b2625e47fcf096e24a78218f047809610932",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/325598bfb2eeabc0aa105e580ba0b2625e47fcf096e24a78218f047809610932.gz",
+                      "download_size":  15829
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
                       "size":  11776,
                       "sha256":  "772431aa84020aca3e8c0d2287bce9216f6a3f3dfcba78ee3b09211bc757452e",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/772431aa84020aca3e8c0d2287bce9216f6a3f3dfcba78ee3b09211bc757452e.gz",
                       "download_size":  4557
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.UnityAnalyticsModule.xml",
+                      "size":  8964,
+                      "sha256":  "6838e9ec67e2f3b82d6abd0905734bacc71ac36a55d703e033eb25d01a6ee17e",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/6838e9ec67e2f3b82d6abd0905734bacc71ac36a55d703e033eb25d01a6ee17e.gz",
+                      "download_size":  1547
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.UnityConnectModule.dll",
@@ -621,11 +803,25 @@
                       "download_size":  3569
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.UnityConnectModule.xml",
+                      "size":  6725,
+                      "sha256":  "138ef18364f9542f9ee4fe634da7ce773be221300d6686daf034f3a2330f07c6",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/138ef18364f9542f9ee4fe634da7ce773be221300d6686daf034f3a2330f07c6.gz",
+                      "download_size":  918
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
                       "size":  6144,
                       "sha256":  "408cd9dbcd81af9c8eda428a5e281da3d9014ba57b4ef1890b7eacc9b0e7cd3e",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/408cd9dbcd81af9c8eda428a5e281da3d9014ba57b4ef1890b7eacc9b0e7cd3e.gz",
                       "download_size":  2386
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.UnityWebRequestAudioModule.xml",
+                      "size":  4539,
+                      "sha256":  "1f064acd063e90ddf0a3409dcea5bab00433731a6d042568de7414a8948c6755",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/1f064acd063e90ddf0a3409dcea5bab00433731a6d042568de7414a8948c6755.gz",
+                      "download_size":  972
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
@@ -635,11 +831,25 @@
                       "download_size":  14488
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.UnityWebRequestModule.xml",
+                      "size":  51085,
+                      "sha256":  "a7d8818fe1293b887bb2dc8cf28b4644bcb3d0d4e1074a086c107f8a32517491",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/a7d8818fe1293b887bb2dc8cf28b4644bcb3d0d4e1074a086c107f8a32517491.gz",
+                      "download_size":  6289
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
                       "size":  5632,
                       "sha256":  "714ad6e906b8b7181b2fc7151b47c62d2e4ae070b694944f255cda5e1be14e03",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/714ad6e906b8b7181b2fc7151b47c62d2e4ae070b694944f255cda5e1be14e03.gz",
                       "download_size":  2318
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.UnityWebRequestTextureModule.xml",
+                      "size":  3322,
+                      "sha256":  "decdd54b622f020b3320f9655bbdd98819c9f1301db755083bbbf69062b5e80d",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/decdd54b622f020b3320f9655bbdd98819c9f1301db755083bbbf69062b5e80d.gz",
+                      "download_size":  783
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
@@ -649,11 +859,25 @@
                       "download_size":  6382
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.UnityWebRequestWWWModule.xml",
+                      "size":  19533,
+                      "sha256":  "d7eab8779f45ba813a9cc291110221d2a0ac07d06c35382959828a39516c4d28",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/d7eab8779f45ba813a9cc291110221d2a0ac07d06c35382959828a39516c4d28.gz",
+                      "download_size":  2288
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.VehiclesModule.dll",
                       "size":  7680,
                       "sha256":  "a39fbf516eb145fbb223dd47f13ad279b5f9176d5c8c1bf6b402ee06f6508d9e",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/a39fbf516eb145fbb223dd47f13ad279b5f9176d5c8c1bf6b402ee06f6508d9e.gz",
                       "download_size":  3013
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.VehiclesModule.xml",
+                      "size":  6165,
+                      "sha256":  "98ed0842939725c6b8d2663c8b6fb7c5746e624d59622821d965d76689dc57ef",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/98ed0842939725c6b8d2663c8b6fb7c5746e624d59622821d965d76689dc57ef.gz",
+                      "download_size":  1337
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.VideoModule.dll",
@@ -663,11 +887,25 @@
                       "download_size":  7343
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.VideoModule.xml",
+                      "size":  26883,
+                      "sha256":  "40381e619d4dfc3976ec8ef658bf4feab7e023e7d712f598ea48a3a153e1c4fa",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/40381e619d4dfc3976ec8ef658bf4feab7e023e7d712f598ea48a3a153e1c4fa.gz",
+                      "download_size":  4107
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.VRModule.dll",
-                      "size":  22016,
-                      "sha256":  "383c96b86d7cee087f64436fc766b2a93488c11c01c559eb966fc81663388742",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/383c96b86d7cee087f64436fc766b2a93488c11c01c559eb966fc81663388742.gz",
-                      "download_size":  8292
+                      "size":  23040,
+                      "sha256":  "7e806d8d48e1020344ee89f23f62887caab09e6c3b442ebe5e888198a4e56a26",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/7e806d8d48e1020344ee89f23f62887caab09e6c3b442ebe5e888198a4e56a26.gz",
+                      "download_size":  8879
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.VRModule.xml",
+                      "size":  27785,
+                      "sha256":  "1e43b53f575103652dce15c0cc38d3a90494aaca8e6a1fd7427b0e76e859707b",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/1e43b53f575103652dce15c0cc38d3a90494aaca8e6a1fd7427b0e76e859707b.gz",
+                      "download_size":  4681
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.WebModule.dll",
@@ -677,6 +915,13 @@
                       "download_size":  12365
                   },
                   {
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.WebModule.xml",
+                      "size":  166,
+                      "sha256":  "52edd4ebfa394e3fca87c5608494a62e96ae7222260f338b7b6fe0f0ac27a839",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/52edd4ebfa394e3fca87c5608494a62e96ae7222260f338b7b6fe0f0ac27a839.gz",
+                      "download_size":  143
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/Managed/UnityEngine.WindModule.dll",
                       "size":  5120,
                       "sha256":  "6051cf6b28bf50a721c3d34224aa4854120917139086f47068e965d7f3108671",
@@ -684,38 +929,38 @@
                       "download_size":  1931
                   },
                   {
-                      "path":  "LostWorldReborn_Data/Managed/UnityFbxPrefab.dll",
-                      "size":  5120,
-                      "sha256":  "5ca7be4604fa565f2f6b28f9df63e69ce6701476b82c9166c79fed9024cc0464",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/5ca7be4604fa565f2f6b28f9df63e69ce6701476b82c9166c79fed9024cc0464.gz",
-                      "download_size":  1960
+                      "path":  "LostWorldReborn_Data/Managed/UnityEngine.WindModule.xml",
+                      "size":  2148,
+                      "sha256":  "0bcc5c1ed039715e1abda5b04bd6a172bafea4e4ae012805609990fef8d534e1",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/0bcc5c1ed039715e1abda5b04bd6a172bafea4e4ae012805609990fef8d534e1.gz",
+                      "download_size":  586
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/Vectrosity.dll",
-                      "size":  117760,
-                      "sha256":  "578581b166bfc2110821efb37325b0a89ca68e499b4a5a9d550befe255f3ed0a",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/578581b166bfc2110821efb37325b0a89ca68e499b4a5a9d550befe255f3ed0a.gz",
-                      "download_size":  36897
+                      "size":  116224,
+                      "sha256":  "9be18f1eacf2abff1334c9deddd49768c5d635cefbf6616cccb97385ba183d4a",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/9be18f1eacf2abff1334c9deddd49768c5d635cefbf6616cccb97385ba183d4a.gz",
+                      "download_size":  36920
                   },
                   {
                       "path":  "LostWorldReborn_Data/Managed/Wwise.dll",
-                      "size":  334848,
-                      "sha256":  "90c5a241078a7b4c63f5ddac743a315ea8e601b3b26719b7b1f58f2e2cff3558",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/90c5a241078a7b4c63f5ddac743a315ea8e601b3b26719b7b1f58f2e2cff3558.gz",
-                      "download_size":  107568
+                      "size":  334336,
+                      "sha256":  "0f53873d21281ca549da2ae71d09de2d2474929f3f99a4facbe801124cf76861",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/0f53873d21281ca549da2ae71d09de2d2474929f3f99a4facbe801124cf76861.gz",
+                      "download_size":  108823
                   },
                   {
                       "path":  "LostWorldReborn_Data/Mono/EmbedRuntime/mono.dll",
                       "size":  2633160,
-                      "sha256":  "2b6838764d176862188be1ad17abcd288a21a5a303b9afe142607f3ec126e591",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/2b6838764d176862188be1ad17abcd288a21a5a303b9afe142607f3ec126e591.gz",
-                      "download_size":  1122363
+                      "sha256":  "d84d29b1e3c6d135ac4e13520c794d8e0259e0524855d6c6cfcdc45c8d70486a",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/d84d29b1e3c6d135ac4e13520c794d8e0259e0524855d6c6cfcdc45c8d70486a.gz",
+                      "download_size":  1122362
                   },
                   {
                       "path":  "LostWorldReborn_Data/Mono/EmbedRuntime/MonoPosixHelper.dll",
                       "size":  113664,
-                      "sha256":  "73e8f00f1d2f1036ac58c5825c02bb9ca5dbbc009d1a6f19abfd904dd537c155",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/73e8f00f1d2f1036ac58c5825c02bb9ca5dbbc009d1a6f19abfd904dd537c155.gz",
+                      "sha256":  "7ce129806bf6175be44087cc2dc8d396dcbdc02c343b4b3cafd4e4e42f6e7b8c",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/7ce129806bf6175be44087cc2dc8d396dcbdc02c343b4b3cafd4e4e42f6e7b8c.gz",
                       "download_size":  59470
                   },
                   {
@@ -895,10 +1140,10 @@
                   },
                   {
                       "path":  "LostWorldReborn_Data/Resources/unity_builtin_extra",
-                      "size":  711592,
-                      "sha256":  "1df0762316401ddf484da2addaeeb378d595b0cbdbbecf59321a6d14e00a4700",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5/1df0762316401ddf484da2addaeeb378d595b0cbdbbecf59321a6d14e00a4700.gz",
-                      "download_size":  128452
+                      "size":  464304,
+                      "sha256":  "239e37ea490da301152972ea797fd8e23a75f35e8ff50b166b1099d19bf842ef",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/239e37ea490da301152972ea797fd8e23a75f35e8ff50b166b1099d19bf842ef.gz",
+                      "download_size":  109034
                   },
                   {
                       "path":  "LostWorldReborn_Data/StreamingAssets/desc.txt",
@@ -21285,6 +21530,20 @@
                       "download_size":  359
                   },
                   {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$newyearsday$beanbag_compi$model$materials$beanbag_compi_green_mini.mat.f590b8c972d90878d0bcdaee8fd94f80.bundle",
+                      "size":  26019,
+                      "sha256":  "38501a5d9504a780191eb40a1a856989e7a56fe54d462e0ee98ea16408323f70",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/38501a5d9504a780191eb40a1a856989e7a56fe54d462e0ee98ea16408323f70.bin",
+                      "download_size":  26019
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$newyearsday$beanbag_compi$model$materials$beanbag_compi_pink_mini.mat.9980ef1cddb206827c5c7315d4eeee9b.bundle",
+                      "size":  26028,
+                      "sha256":  "c219dcad270abf503003201f061f0015184913eab928dbab55dc3b5ed645461a",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/c219dcad270abf503003201f061f0015184913eab928dbab55dc3b5ed645461a.bin",
+                      "download_size":  26028
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$newyearsday$beanbag_compi$model$materials$beanbag_compi_pink_mini.mat.bundle.manifest",
                       "size":  681,
                       "sha256":  "5220551901c8a67715a84d073a05d73ff2dff6c60e98788d1bffdc08c9157665",
@@ -21297,6 +21556,13 @@
                       "sha256":  "2c3bf15acb8c7fa41763db7ea4f5a31450ab9f0d814ff87bfad18f1250c203f6",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5-p4/2c3bf15acb8c7fa41763db7ea4f5a31450ab9f0d814ff87bfad18f1250c203f6.gz",
                       "download_size":  358
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$newyearsday$beanbag_compi$model$materials$beanbag_compi_yellow_mini.mat.f2aecd4bd0a3990a856859cbff13d5bd.bundle",
+                      "size":  26050,
+                      "sha256":  "1d86a06ae19a93107d8585ac5326245df288074bc73fd9b25cf64ae4a6ed2e6d",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/1d86a06ae19a93107d8585ac5326245df288074bc73fd9b25cf64ae4a6ed2e6d.bin",
+                      "download_size":  26050
                   },
                   {
                       "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$newyearsday$beanbag_compi.8a0020e5462264096548bfc62d4ad3e9.bundle",
@@ -21523,11 +21789,25 @@
                       "download_size":  716
                   },
                   {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_01.mat.1e71ced7ff1c47b2e82c3a16322bf9c1.bundle",
+                      "size":  279870,
+                      "sha256":  "9e8fd5aa80f73c207859954ad37799293e5947718e22c927ecb904e3ad7f21b8",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/9e8fd5aa80f73c207859954ad37799293e5947718e22c927ecb904e3ad7f21b8.bin",
+                      "download_size":  279870
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_01.mat.bundle.manifest",
                       "size":  581,
                       "sha256":  "03ad17d0c49831fb185baa1de91079f198f569d7399f0730e6bb0a2bf6216696",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5-p4/03ad17d0c49831fb185baa1de91079f198f569d7399f0730e6bb0a2bf6216696.gz",
                       "download_size":  335
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_02.mat.648eed277a5edb0a74c5a1a9ea4d1f8e.bundle",
+                      "size":  336485,
+                      "sha256":  "b3fc1f4138c42d29c26c4459fa280611865e78abbb485e9400ede29d0f39da05",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/b3fc1f4138c42d29c26c4459fa280611865e78abbb485e9400ede29d0f39da05.bin",
+                      "download_size":  336485
                   },
                   {
                       "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_02.mat.bundle.manifest",
@@ -21537,11 +21817,25 @@
                       "download_size":  337
                   },
                   {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_03.mat.4758816ca02c333deb0f4bbabd67bda7.bundle",
+                      "size":  359775,
+                      "sha256":  "c2723f8d2344d4296187d00fa4019f83bad901b6f29635bd94a69ea599af4922",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/c2723f8d2344d4296187d00fa4019f83bad901b6f29635bd94a69ea599af4922.bin",
+                      "download_size":  359775
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_03.mat.bundle.manifest",
                       "size":  581,
                       "sha256":  "61ec54c5797302a0e14ad7c1b68230f69c566025098e04e912027cfb9075b689",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5-p4/61ec54c5797302a0e14ad7c1b68230f69c566025098e04e912027cfb9075b689.gz",
                       "download_size":  336
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_05.mat.a6cb0483db95fea12191fbb228e783a3.bundle",
+                      "size":  319223,
+                      "sha256":  "e2b1cb9dd8f6d4149a65e9720f945fb7cefcbda6100b03b12c66e2cb29b8d055",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/e2b1cb9dd8f6d4149a65e9720f945fb7cefcbda6100b03b12c66e2cb29b8d055.bin",
+                      "download_size":  319223
                   },
                   {
                       "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_05.mat.bundle.manifest",
@@ -21551,11 +21845,25 @@
                       "download_size":  337
                   },
                   {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_06.mat.4e049b23404a75d9273ceffb551ddf9d.bundle",
+                      "size":  339979,
+                      "sha256":  "57504d41cfbd596dcdd298ecf2aad77911bdcf98f881b893f51a0d5fa8036daa",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/57504d41cfbd596dcdd298ecf2aad77911bdcf98f881b893f51a0d5fa8036daa.bin",
+                      "download_size":  339979
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_06.mat.bundle.manifest",
                       "size":  580,
                       "sha256":  "86df4c71698e0ed92257cb88a0f35fc7fa0ca0b9da461f1fe8d6ff1d9602e7a6",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5-p4/86df4c71698e0ed92257cb88a0f35fc7fa0ca0b9da461f1fe8d6ff1d9602e7a6.gz",
                       "download_size":  337
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_06_fabric.mat.032ff0fe2f851672780ca56b926f27ec.bundle",
+                      "size":  340015,
+                      "sha256":  "725175cf528ee75ae027e316798886871581c878de3933f75ca5a43352081d09",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/725175cf528ee75ae027e316798886871581c878de3933f75ca5a43352081d09.bin",
+                      "download_size":  340015
                   },
                   {
                       "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_06_fabric.mat.bundle.manifest",
@@ -21565,11 +21873,25 @@
                       "download_size":  343
                   },
                   {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_06_fireplace.mat.0491b13bff5547ac731cdcd759e2d99b.bundle",
+                      "size":  340000,
+                      "sha256":  "7d01c97280ca6f3542604d8158ed1fd6fffc1235edc6703ad3f5202a223b977f",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/7d01c97280ca6f3542604d8158ed1fd6fffc1235edc6703ad3f5202a223b977f.bin",
+                      "download_size":  340000
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_06_fireplace.mat.bundle.manifest",
                       "size":  590,
                       "sha256":  "e855ee60a0ffb035825235cad26569ede57d24c5ffdc263fb4b570dedc7245a8",
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5-p4/e855ee60a0ffb035825235cad26569ede57d24c5ffdc263fb4b570dedc7245a8.gz",
                       "download_size":  343
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_spa.mat.6fba4d3d63b2cc1455eb03e9db08fd9e.bundle",
+                      "size":  58351,
+                      "sha256":  "7c713bf69fa509016af0b659a7a53969ed754692f0498c79babe1f01b503b758",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/7c713bf69fa509016af0b659a7a53969ed754692f0498c79babe1f01b503b758.bin",
+                      "download_size":  58351
                   },
                   {
                       "path":  "LostWorldReborn_Data/StreamingAssets/AssetBundles/models$prop$event$volcanic$sauna_01_rock_volcanic$model$materials$sauna_01_rock_volcanic_spa.mat.bundle.manifest",
@@ -31043,6 +31365,55 @@
                       "download_size":  1233157
                   },
                   {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/Audio/GeneratedSoundBanks/Android/common_preload.bnk",
+                      "size":  5433040,
+                      "sha256":  "742f8c6c016f7e511732f2ff8d5c0b742230fa2ae5fbfb5beafd9407aea740e9",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/742f8c6c016f7e511732f2ff8d5c0b742230fa2ae5fbfb5beafd9407aea740e9.bin",
+                      "download_size":  5433040
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/Audio/GeneratedSoundBanks/Android/Init.bnk",
+                      "size":  5623,
+                      "sha256":  "6d9f9e8af349df38872c3ade1ec2b3c945c8e2d0579cf7234ba20857f00080f5",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/6d9f9e8af349df38872c3ade1ec2b3c945c8e2d0579cf7234ba20857f00080f5.gz",
+                      "download_size":  1882
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/Audio/GeneratedSoundBanks/Android/main_preload.bnk",
+                      "size":  32,
+                      "sha256":  "5288d86070b87e4cf124ffb2f29e818a9377d421f7e14cc0b65c3694590cfad0",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5-p5/5288d86070b87e4cf124ffb2f29e818a9377d421f7e14cc0b65c3694590cfad0.bin",
+                      "download_size":  32
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/Audio/GeneratedSoundBanks/Android/prologue_preload.bnk",
+                      "size":  3007684,
+                      "sha256":  "1719d598bd4c6060bce871c62abd3718b5e6caa27dd8f669573bb8ddabc92b8b",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/1719d598bd4c6060bce871c62abd3718b5e6caa27dd8f669573bb8ddabc92b8b.bin",
+                      "download_size":  3007684
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/Audio/GeneratedSoundBanks/Android/title_preload.bnk",
+                      "size":  4364319,
+                      "sha256":  "b7a4d339a75dc39ad192df62b6b6a6122cd47b6a2150449f53ae529342dbfec9",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/b7a4d339a75dc39ad192df62b6b6a6122cd47b6a2150449f53ae529342dbfec9.bin",
+                      "download_size":  4364319
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/Audio/GeneratedSoundBanks/Android/en_US/voice_npc_prologue_train_preload.bnk",
+                      "size":  830500,
+                      "sha256":  "95b6697dcf0cee3985ad72b469acb3d9fff8de38a613e03729e5c08e7018e79e",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/95b6697dcf0cee3985ad72b469acb3d9fff8de38a613e03729e5c08e7018e79e.bin",
+                      "download_size":  830500
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/Audio/GeneratedSoundBanks/Android/ko_KR/voice_npc_prologue_train_preload.bnk",
+                      "size":  767892,
+                      "sha256":  "1cdfe97b5bc985d55d438855c013e9cdb2ed696904448bf357a75434f8d5b4ee",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/1cdfe97b5bc985d55d438855c013e9cdb2ed696904448bf357a75434f8d5b4ee.bin",
+                      "download_size":  767892
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows/common_preload.bnk",
                       "size":  10668063,
                       "sha256":  "2dca7bc3f53a5772ad145b5b5a3d16bb3adcc20f6e8c509018fecdd90520d8cd",
@@ -31092,11 +31463,60 @@
                       "download_size":  1305825
                   },
                   {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/LostWorld/LostWorld",
+                      "size":  1512,
+                      "sha256":  "f9751a3a8fa6617c40f6ebbfe9e8e981ac0f3d77ba2a8ffb812395c7c5c3faea",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/f9751a3a8fa6617c40f6ebbfe9e8e981ac0f3d77ba2a8ffb812395c7c5c3faea.gz",
+                      "download_size":  1219
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/LostWorld/LostWorld.manifest",
+                      "size":  150,
+                      "sha256":  "fba3b6e230cf2276b57e0c84e60dd2c85a3ae8a1cd1f1d2f776a52a786fa30c0",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/fba3b6e230cf2276b57e0c84e60dd2c85a3ae8a1cd1f1d2f776a52a786fa30c0.gz",
+                      "download_size":  138
+                  },
+                  {
                       "path":  "LostWorldReborn_Data/StreamingAssets/LostWorld/personagem-base.bundle",
-                      "size":  6750349,
-                      "sha256":  "787163caf64b5dd3d51ae639ffbd9270365796511f4f8ba5a563220c00093e9a",
-                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.11/787163caf64b5dd3d51ae639ffbd9270365796511f4f8ba5a563220c00093e9a.gz",
-                      "download_size":  4260747
+                      "size":  232698,
+                      "sha256":  "4faf7f932ce6651ef648ce2abc95bc52de760ddeb06a0bf96fb1d43de5bac474",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/4faf7f932ce6651ef648ce2abc95bc52de760ddeb06a0bf96fb1d43de5bac474.gz",
+                      "download_size":  195443
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/LostWorld/personagem-base.bundle.manifest",
+                      "size":  1952,
+                      "sha256":  "106d6c032f791a338cbf24d2ff24cc1db7c65eefe9cdb91c07442d5cab196236",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/106d6c032f791a338cbf24d2ff24cc1db7c65eefe9cdb91c07442d5cab196236.gz",
+                      "download_size":  598
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/Movie/Mobile/balloon.mp4",
+                      "size":  1626324,
+                      "sha256":  "38bf8475f7e2f9b0559879cf6df0bc91466b0f5b6a5a14d46339e8c77d49874d",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/38bf8475f7e2f9b0559879cf6df0bc91466b0f5b6a5a14d46339e8c77d49874d.bin",
+                      "download_size":  1626324
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/Movie/Mobile/sailing.mp4",
+                      "size":  3459096,
+                      "sha256":  "7993e639df0890c45f38518b93d643eaff0b7f1d27bbdaf8be819c3ee039cb7a",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/7993e639df0890c45f38518b93d643eaff0b7f1d27bbdaf8be819c3ee039cb7a.gz",
+                      "download_size":  3007787
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/Movie/Mobile/title.mp4",
+                      "size":  4955278,
+                      "sha256":  "38d5e060a9f0180dfa485130855a09cffe85093ba81ceae93217c8464429312c",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/38d5e060a9f0180dfa485130855a09cffe85093ba81ceae93217c8464429312c.gz",
+                      "download_size":  4506523
+                  },
+                  {
+                      "path":  "LostWorldReborn_Data/StreamingAssets/Movie/Mobile/warping.mp4",
+                      "size":  2636822,
+                      "sha256":  "2ceba1bd554439a2baa4749c67afccd4d78032a74332f2a5445e342d0ce45a32",
+                      "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.0/2ceba1bd554439a2baa4749c67afccd4d78032a74332f2a5445e342d0ce45a32.gz",
+                      "download_size":  2481264
                   },
                   {
                       "path":  "LostWorldReborn_Data/StreamingAssets/Movie/PC/balloon.mp4",
